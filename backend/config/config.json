@@ -1,0 +1,14 @@
+{
+  "development": {
+    "dialect": "sqlite",
+    "storage": "library.sqlite"
+  },
+  "test": {
+    "dialect": "sqlite",
+    "storage": "library.test.sqlite"
+  },
+  "production": {
+    "dialect": "sqlite",
+    "storage": "library.prod.sqlite"
+  }
+}
